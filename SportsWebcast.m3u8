@@ -1,11 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="Sabres @ Kraken" tvg-logo="https://slapstreams.com/wp-content/uploads/2021/10/Seattle-Kraken-logo-.png" group-title="NHLWebcast - Live Games",Sabres @ Kraken
+#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="Avalanche @ Blues" tvg-logo="https://slapstreams.com/wp-content/uploads/2021/04/St.-Louis-Blues.svg" group-title="NHLWebcast - Live Games",Avalanche @ Blues
 #EXTVLCOPT:http-origin=https://slapstreams.com/
 #EXTVLCOPT:http-referrer=https://slapstreams.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/115.0
-https://s5.crisphd.top/auth/97.m3u8?token=bHvCa89SYgjzVXMG7gz_pZzSurfmTEaIM03iEmY9zHoqAt31LY6xALJzaGAKGg3LnBPFvcKaOXlxDuP2oIK0bJK9o4Y2PqP19Qmbaot7oYY19Hn_VcVq7XFY_5fK4DUxO-0479RM_BGs6X3bAlSknFzFdIiO9E4gXYlkkrYCJp9l2TIV6AozQ2jLNur5qWJSaofpQKaiMDJx3B-mzLqnDUn8bhFJnmZovUo00uD4opgcGMM4gqH5lu10KFT3HLFeFllHCjkR1PNnkcjEbCq-bwIK0AZ78yqJ2snceiQBOaktKOAFzvScIv0upJjsAWMTKRCKufSIlLC3e-gpZ3Q7Q-g9xm9uq6jseq-CEoZw4N6KtvWOLmfdcEnwcYYMjd-RrL3I43WpraMaJZyuWmYmEur6GHSNQmVa0r7BG4k_cAxzqekzL_MjTOlLRBzZHT0as8vAjpw-BQvdCzPH9Wk2tetqZQoeefKyCvsYp25FEtJZX_JF97mNYpT5OmIK-uo3nJwKpWx60p-ehSbG5cPjFWe2u1V2O1R9dsrLEGRZ4KCmFTXQYYJkjG5RSEOmvb0hFjXI4v5_4eeA0wT3-1wnb51u8XdBd4s4x2ubXbMMQ2Pc7Wq_65ac-hhJz3MxmQr5
-#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="Sharks @ Penguins" tvg-logo="https://slapstreams.com/wp-content/uploads/2021/04/Pittsburgh-Penguins-.svg" group-title="NHLWebcast - Live Games",Sharks @ Penguins
-#EXTVLCOPT:http-origin=https://slapstreams.com/
-#EXTVLCOPT:http-referrer=https://slapstreams.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/115.0
-https://s5.crisphd.top/auth/99.m3u8?token=ge9TPhW14piY84W6DYbxpQHPnOORmbXDsYIHknC0hWQkCzC20AM8Aj9TKBcOMugylYmZKVQtC5N-MTb3dnnNJg2HecWB0e8XFHXPHQrOFALzctCwxKb_tWRhimpokD_Tlzanis-g4Bi0JVMQtIjaGgerP83q9VV-TXEwKWDHmA09G8uPHHwJYZRFUjk1tsreumLNaGwGuAmWw2Lvt8Kd70hrL8U9uKJ_brcdCAb1auqmnMnLWzSzCoIzLPMKZsuhTPHZPsBO-53QETsY42PuZAU1Upwpu6uOly5s53hTRxBrbdPtv3-wOv4Y5V_E4P42VDz4gmhHa0s9uao-MXldfjIBSfYMsDfpyIqa5pdIpHCEsEE4rUecGgLDac63-9d0R7G6SDYAel6ExABIm_LApe6P0ckrrfLUz53chyKDBso3B5hBTFG47SwEHxDlsvmfpMIYYFNnQdypB-eEd0oc9MmM4K-Kqp2R03ciUlDPnhaOSrT7Jbs1aF38NT9FODBjXpVs6o9p_S58p7WrgcvUXjuaxhVbLhACFflgyFGk3SherisvT6Y6wJSmfYDzQKkwrHnnnb8J9YPSRYUAlOQHumnFtktpiUvq10DZZl_w11Tl9k5SkmzkIYQ9A7vZBkaR
+https://webcast-origin.b-cdn.net/bcdn_token=lUxnT5cImZkrZGOE_AZuCqq1Ix4SMpG-DpnactV6CoU&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGCsOP6ujenwnu5jEpfSbN0%2F&expires=1796770011/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGCsOP6ujenwnu5jEpfSbN0/86.m3u8
