@@ -3,11 +3,9 @@ import requests
 OUTPUT_FILE = "combined_playlist.m3u"
 
 M3U_SOURCES = [
-    "https://raw.githubusercontent.com/noveylynmarieignacio-blip/activeuser.json/refs/heads/main/pureiptv.m3u",
-    "https://tvpass.org/playlist/m3u",
-    "https://viplaylist.vercel.app/Roku.m3u",
-    "https://viplaylist.vercel.app/ssungph.m3u",
-    "https://premiumm3u.vercel.app/skygo.m3u",
+    "https://raw.githubusercontent.com/pure-oren/activeuser.json/refs/heads/main/Neroflix.m3u",
+    "https://ppv.atone77721.workers.dev/SportsWebcast.m3u8",
+    
 
 ]
 
