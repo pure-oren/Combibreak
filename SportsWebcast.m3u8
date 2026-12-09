@@ -1,6 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="Avalanche @ Blues" tvg-logo="https://slapstreams.com/wp-content/uploads/2021/04/St.-Louis-Blues.svg" group-title="NHLWebcast - Live Games",Avalanche @ Blues
+#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-name="Oilers @ Wild" tvg-logo="https://slapstreams.com/wp-content/uploads/2021/04/Minnesota-Wild.svg" group-title="NHLWebcast - Live Games",Oilers @ Wild
 #EXTVLCOPT:http-origin=https://slapstreams.com/
 #EXTVLCOPT:http-referrer=https://slapstreams.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/115.0
-https://webcast-origin.b-cdn.net/bcdn_token=lUxnT5cImZkrZGOE_AZuCqq1Ix4SMpG-DpnactV6CoU&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGCsOP6ujenwnu5jEpfSbN0%2F&expires=1796770011/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGCsOP6ujenwnu5jEpfSbN0/86.m3u8
+https://s3.thegamehd.top/auth/105.m3u8?token=TG5JURf_b2WiWnkV3aPjjMnVDtRrGl9bvMqz8_2aA3VBzVpupZbauC-D8VortQeoCxQPOzMKMhNh_TJKEB6W3WQTweIXgHT9oRxF_UWhF16wRuUmS5b_TYvWCdN1v2R1DIS6bkEEHBxLD5XPx6OdX7g6OUVD_sPhdqEa3vGAPv1CfsR4JiAinzZubfh2c1XAWlHII309fgCu-NrP_iNAMOb9v9ATZGfH85XCB-WZxViH_dm50EaHmDQGD-f_w90F0nQDC0GENvtx8B3yKOSe1A29glQMs29WvHBS9rWKgKkk1a-O6lwaZiP-yaywQ1iHR1h4iO6ZNPi6KgDyCk5u47wK7pX3oeX4WqcE56bCMyJhIlBG-SyEE7H-Rd0ARlOIIhJXg6EKvKfdaw1KzU5eaot5m-1JSGxjPwubekhElwUrqSQDV1XJK_KAoWlwmAIG4j76OOgQiEV6kfjEq1_3ogQgpFuUiIiwXjrsswe8D2GVjgUvqEyhOlhRqrONZlzvM8TqdhTn288PwqGXu05ZUIXhs2x6u_2is988u2pq0Gp0pM64YMSh60szLVv6a-01YjdgorAN2oIadoCHUoMDFm_Z8vKn-IOY4byVEYLKWMw
