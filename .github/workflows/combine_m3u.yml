@@ -3,8 +3,10 @@ name: Combine M3U (No Deduplication)
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 */12 * * *" # every 12 hours # runs every 12 hours
-
+    - cron: "0,30 21-23 * * *"  # 5:00-7:30 AM PHT
+    - cron: "0,30 0-3 * * *"    # 8:00-11:30 AM PHT
+    - cron: "0 4 * * *"         # 12:00 NN PHT
+    
 permissions:
   contents: write   # 👈 THIS IS THE IMPORTANT PART
 
