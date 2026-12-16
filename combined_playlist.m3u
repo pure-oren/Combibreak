@@ -2538,19 +2538,67 @@ https://jmp2.uk/rok-b953c51bbdf5866b3816740c3da7c124.m3u8
 https://jmp2.uk/rok-427be38e736e5c6e92bd1cec086e941a.m3u8
 #EXTINF:-1 channel-id="a1e38b83ae2a56f09f4d2ee8ed206b35" tvg-id="a1e38b83ae2a56f09f4d2ee8ed206b35" tvg-chno="116" tvg-name="Weathernation" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/a1e38b83ae2a56f09f4d2ee8ed206b35/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1670264331925_WN_Roku_EPG_centered.png" group-title="Weather",Weathernation
 https://jmp2.uk/rok-a1e38b83ae2a56f09f4d2ee8ed206b35.m3u8
-#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nhl-la-det.png" group-title="NHL",Los Angeles Kings vs Detroit Red Wings (PH DEC 16 @ 08:30 AM PHT)
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/nhl-streams-6
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/fighting.png" group-title="Fighting",AEW (PH DEC 17 @ 09:00 AM PHT)
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/aew
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
-https://admin2.formaturamaxi.com.br/nhl6.m3u8
-#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nhl-sea-nsh.png" group-title="NHL",Seattle Kraken vs Nashville Predators (PH DEC 16 @ 09:00 AM PHT)
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/nhl-streams-8
+https://tedesco.formaturamaxi.com.br/aew.m3u8
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nba-cle-orl.png" group-title="NBA",Cleveland Cavaliers vs Orlando Magic (PH DEC 17 @ 08:00 AM PHT)
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-5
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
-https://admin2.formaturamaxi.com.br/nhl8.m3u8
+https://tedesco.formaturamaxi.com.br/nba5.m3u8
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nba-dal-bkn.png" group-title="NBA",Dallas Mavericks vs Brooklyn Nets (PH DEC 17 @ 08:30 AM PHT)
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-6
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+https://admin2.formaturamaxi.com.br/nba6.m3u8
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nba-lac-cha.png" group-title="NBA",Los Angeles Clippers vs Charlotte Hornets (PH DEC 17 @ 08:00 AM PHT)
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-2
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+https://admin2.formaturamaxi.com.br/nba.m3u8
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nba-lal-min.png" group-title="NBA",Los Angeles Lakers vs Minnesota Timberwolves (PH DEC 17 @ 10:30 AM PHT)
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-13
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+https://admin2.formaturamaxi.com.br/nba13.m3u8
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nba-phx-det.png" group-title="NBA",Phoenix Suns vs Detroit Pistons (PH DEC 17 @ 08:00 AM PHT)
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-3
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+https://admin2.formaturamaxi.com.br/nba3.m3u8
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nba-sac-okc.png" group-title="NBA",Sacramento Kings vs Oklahoma City Thunder (PH DEC 17 @ 09:00 AM PHT)
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-11
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+https://admin2.formaturamaxi.com.br/nba11.m3u8
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nba-sa-tor.png" group-title="NBA",San Antonio Spurs vs Toronto Raptors (PH DEC 17 @ 08:30 AM PHT)
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-7
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+https://admin2.formaturamaxi.com.br/nba7.m3u8
+#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nba-utah-chi.png" group-title="NBA",Utah Jazz vs Chicago Bulls (PH DEC 17 @ 09:00 AM PHT)
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-8
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+https://admin2.formaturamaxi.com.br/nba8.m3u8
+#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nhl-nyi-col.png" group-title="NHL",New York Islanders vs Colorado Avalanche (PH DEC 17 @ 10:00 AM PHT)
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/nhl-streams-2
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+https://tedesco.formaturamaxi.com.br/nhl2.m3u8
+#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nhl-nyr-phi.png" group-title="NHL",New York Rangers vs Philadelphia Flyers (PH DEC 17 @ 08:30 AM PHT)
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/nhl-streams-1
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+https://tedesco.formaturamaxi.com.br/nhl.m3u8
+#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nhl-sj-vgk.png" group-title="NHL",San Jose Sharks vs Vegas Golden Knights (PH DEC 17 @ 11:00 AM PHT)
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/nhl-streams-4
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+https://admin2.formaturamaxi.com.br/nhl4.m3u8
+#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nhl-van-ana.png" group-title="NHL",Vancouver Canucks vs Anaheim Ducks (PH DEC 17 @ 10:00 AM PHT)
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/nhl-streams-3
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+https://tedesco.formaturamaxi.com.br/nhl3.m3u8
 #EXTINF:-1 tvg-id="Racing.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/racing.png" group-title="Racing",Snowball Derby (PH DEC 7 @ 03:00 AM PHT)
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/floracing-1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 https://admin2.formaturamaxi.com.br/flo.m3u8
-#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/soccer.png" group-title="Soccer",Zamora vs Real Betis (PH DEC 16 @ 02:00 AM PHT)
+#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/soccer.png" group-title="Soccer",Liverpool vs Bournemouth (PH DEC 17 @ 04:00 AM PHT)
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-6
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+https://tedesco.formaturamaxi.com.br/cbssn.m3u8
+#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/soccer.png" group-title="Soccer",PSG vs Mamelodi Sundowns (PH DEC 17 @ 12:00 AM PHT)
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-2
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 https://tedesco.formaturamaxi.com.br/prem1.m3u8
