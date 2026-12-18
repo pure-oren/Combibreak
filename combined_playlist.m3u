@@ -2538,34 +2538,22 @@ https://jmp2.uk/rok-b953c51bbdf5866b3816740c3da7c124.m3u8
 https://jmp2.uk/rok-427be38e736e5c6e92bd1cec086e941a.m3u8
 #EXTINF:-1 channel-id="a1e38b83ae2a56f09f4d2ee8ed206b35" tvg-id="a1e38b83ae2a56f09f4d2ee8ed206b35" tvg-chno="116" tvg-name="Weathernation" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/a1e38b83ae2a56f09f4d2ee8ed206b35/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1670264331925_WN_Roku_EPG_centered.png" group-title="Weather",Weathernation
 https://jmp2.uk/rok-a1e38b83ae2a56f09f4d2ee8ed206b35.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/fighting.png" group-title="Fighting",AEW: Worlds End (PH DEC 20 @ 09:00 AM PHT)
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/aew
-#EXTVLCOPT:http-user-agent=okhttp/4.12.0
-https://admin2.formaturamaxi.com.br/aew.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/fighting.png" group-title="Fighting",East vs West XXVIII (PH DEC 20 @ 06:00 AM PHT)
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/fighting.png" group-title="Fighting",TNA (PH DEC 18 @ 09:00 AM PHT)
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 https://admin2.formaturamaxi.com.br/ppv.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/fighting.png" group-title="Fighting",WWE Smackdown (PH DEC 19 @ 09:00 AM PHT)
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/wwe-streams
+#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nhl-car-uta.png" group-title="NHL",Carolina Hurricanes vs Utah Mammoth (PH DEC 18 @ 10:00 AM PHT)
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/nhl-streams-8
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
-https://admin.formaturamaxi.com.br/wwe.m3u8
-#EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nba-dal-phi.png" group-title="NBA",Dallas Mavericks vs Philadelphia 76ers (PH DEC 18 @ 08:00 AM PHT)
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-2
+https://admin2.formaturamaxi.com.br/nhl8.m3u8
+#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nhl-det-wsh.png" group-title="NHL",Detroit Red Wings vs Washington Capitals (PH DEC 18 @ 08:00 AM PHT)
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/nhl-streams-4
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
-https://admin2.formaturamaxi.com.br/nba2.m3u8
-#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nhl-cgy-tb.png" group-title="NHL",Calgary Flames vs Tampa Bay Lightning (PH DEC 18 @ 08:00 AM PHT)
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/nhl-streams-2
+https://admin2.formaturamaxi.com.br/nhl4.m3u8
+#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nhl-tor-nj.png" group-title="NHL",Toronto Maple Leafs vs New Jersey Devils (PH DEC 18 @ 08:30 AM PHT)
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/nhl-streams-6
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
-https://admin2.formaturamaxi.com.br/nhl2.m3u8
-#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nhl-la-pit.png" group-title="NHL",Los Angeles Kings vs Pittsburgh Penguins (PH DEC 18 @ 08:00 AM PHT)
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/nhl-streams-3
-#EXTVLCOPT:http-user-agent=okhttp/4.12.0
-https://admin.formaturamaxi.com.br/nhl3.m3u8
-#EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nhl-stl-bos.png" group-title="NHL",St. Louis Blues vs Boston Bruins (PH DEC 18 @ 08:00 AM PHT)
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/nhl-streams-1
-#EXTVLCOPT:http-user-agent=okhttp/4.12.0
-https://admin2.formaturamaxi.com.br/nhl.m3u8
+https://admin2.formaturamaxi.com.br/nhl6.m3u8
 #EXTINF:-1 tvg-id="Racing.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/racing.png" group-title="Racing",Snowball Derby (PH DEC 7 @ 03:00 AM PHT)
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/floracing-1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
@@ -2574,7 +2562,7 @@ https://admin2.formaturamaxi.com.br/flo.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-4
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 https://admin2.formaturamaxi.com.br/tnt3.m3u8
-#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/soccer.png" group-title="Soccer",Crewe Alexandra vs Salford City (PH DEC 18 @ 04:00 AM PHT)
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-10
+#EXTINF:-1 tvg-id="Soccer.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/soccer.png" group-title="Soccer",Al Hilal vs Abha (PH DEC 18 @ 12:00 AM PHT)
+#EXTVLCOPT:http-referrer=https://roxiestreams.su/soccer-streams-1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
-https://admin2.formaturamaxi.com.br/foot.m3u8
+https://admin.formaturamaxi.com.br/fsp.m3u8
