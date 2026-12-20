@@ -2569,7 +2569,7 @@ https://admin2.formaturamaxi.com.br/ppv3.m3u8
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/fighting.png" group-title="Fighting",RAF 16: Chimaev vs. Evans (PH DEC 20 @ 09:00 AM PHT)
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/ppv-streams-5
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
-https://admin2.formaturamaxi.com.br/ncaa4.m3u8
+https://admin2.formaturamaxi.com.br/ppv5.m3u8
 #EXTINF:-1 tvg-id="NBA.Basketball.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nba-chi-dal.png" group-title="NBA",Chicago Bulls vs Dallas Mavericks (PH DEC 20 @ 09:00 AM PHT)
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nba-streams-3
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
@@ -2601,7 +2601,7 @@ https://admin2.formaturamaxi.com.br/nhl3.m3u8
 #EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nhl-la-cbj.png" group-title="NHL",Los Angeles Kings vs Columbus Blue Jackets (PH DEC 20 @ 08:00 AM PHT)
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nhl-streams-6
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
-https://admin.formaturamaxi.com.br/nhl6.m3u8
+https://admin2.formaturamaxi.com.br/nhl6.m3u8
 #EXTINF:-1 tvg-id="NHL.Hockey.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/nhl-mtl-min.png" group-title="NHL",Montreal Canadiens vs Minnesota Wild (PH DEC 20 @ 08:00 AM PHT)
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nhl-streams-7
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
@@ -2622,10 +2622,6 @@ https://admin2.formaturamaxi.com.br/nhl4.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/nhl-streams-3
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 https://admin2.formaturamaxi.com.br/nhl3.m3u8
-#EXTINF:-1 tvg-id="Racing.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/racing.png" group-title="Racing",Formula 1 - Abu Dhabi Grand Prix (PH DEC 6 @ 09:00 PM PHT)
-#EXTVLCOPT:http-referrer=https://roxiestreams.su/f1
-#EXTVLCOPT:http-user-agent=okhttp/4.12.0
-https://admin2.formaturamaxi.com.br/f1.m3u8
 #EXTINF:-1 tvg-id="Racing.Dummy.us" tvg-logo="https://raw.githubusercontent.com/nero31994/sportsflix-logos/main/logos/racing.png" group-title="Racing",Snowball Derby (PH DEC 7 @ 03:00 AM PHT)
 #EXTVLCOPT:http-referrer=https://roxiestreams.su/floracing-1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
