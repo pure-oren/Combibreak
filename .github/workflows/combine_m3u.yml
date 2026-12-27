@@ -2,12 +2,14 @@ name: Combine M3U (No Deduplication)
 
 on:
   workflow_dispatch:
+  repository_dispatch:
+    types: [combine-m3u]
   schedule:
     - cron: "0 22,23 * * *"   # 6:00, 7:00 AM PHT
     - cron: "0 0-3 * * *"     # 8:00-11:00 AM PHT
 
 permissions:
-  contents: write   # 👈 THIS IS THE IMPORTANT PART
+  contents: write
 
 jobs:
   combine:
