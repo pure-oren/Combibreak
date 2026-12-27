@@ -6,6 +6,7 @@ OUTPUT_FILE = "combined_playlist.m3u"
 M3U_SOURCES = [
     "https://raw.githubusercontent.com/pure-oren/activeuser.json/refs/heads/main/Neroflix.m3u",
     "https://roxie-playlist.kkt01.workers.dev/b780242e14038d64f01ff482/roxie.m3u",
+    "https://n-b-a.hellohayahay.workers.dev",
 ]
 
 
