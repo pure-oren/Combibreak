@@ -2638,6 +2638,10 @@ https://admin2.formaturamaxi.com.br/nba.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.biz/nba-streams-2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; SM-A556B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36
 https://admin2.formaturamaxi.com.br/nba2.m3u8
+#EXTINF:-1 tvg-logo-home="https://images.hayahay.app/nba/bos.webp?v=1" tvg-logo-away="https://images.hayahay.app/nba/cle.webp?v=1" tvg-status="scheduled" tvg-id="game" tvg-logo="https://images.hayahay.app/nba/bos.webp?v=1",Celtics vs Cavaliers • 12/29 | 9:00 AM 2
+#EXTVLCOPT:http-referrer=https://roxiestreams.biz/nba-streams-2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; SM-A556B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36
+https://admin.formaturamaxi.com.br/celtics.m3u8
 #EXTINF:-1 tvg-logo-home="https://images.hayahay.app/nba/phx.webp?v=1" tvg-logo-away="https://images.hayahay.app/nba/gsw.webp?v=1" tvg-status="scheduled" tvg-id="game" tvg-quality="FHD" tvg-logo="https://images.hayahay.app/nba/phx.webp?v=1",Suns vs Warriors • 12/29 | 10:00 AM 1
 #EXTVLCOPT:http-referrer=https://roxiestreams.biz/nba-streams-3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; SM-A556B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36
@@ -2645,4 +2649,8 @@ https://admin2.formaturamaxi.com.br/nba3.m3u8
 #EXTINF:-1 tvg-logo-home="https://images.hayahay.app/nba/den.webp?v=1" tvg-logo-away="https://images.hayahay.app/nba/min.webp?v=1" tvg-status="scheduled" tvg-id="game" tvg-quality="FHD" tvg-logo="https://images.hayahay.app/nba/den.webp?v=1",Nuggets vs Timberwolves • 12/29 | 11:30 AM 1
 #EXTVLCOPT:http-referrer=https://roxiestreams.biz/nba-streams-4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; SM-A556B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36
-https://admin2.formaturamaxi.com.br/nba4.m3u8
+https://admin2.formaturamaxi.com.br/nba2.m3u8
+#EXTINF:-1 tvg-logo-home="https://images.hayahay.app/nba/den.webp?v=1" tvg-logo-away="https://images.hayahay.app/nba/min.webp?v=1" tvg-status="scheduled" tvg-id="game" tvg-quality="FHD" tvg-logo="https://images.hayahay.app/nba/den.webp?v=1",Nuggets vs Timberwolves • 12/29 | 11:30 AM 2
+#EXTVLCOPT:http-referrer=https://roxiestreams.biz/nba-streams-4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; SM-A556B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36
+https://admin2.formaturamaxi.com.br/nba.m3u8
