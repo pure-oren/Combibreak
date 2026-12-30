@@ -2844,16 +2844,11 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/boston-celtics-vs-chicago-bulls
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/bkn.png" group-title="NBA",Brooklyn Nets vs Portland Trail Blazers • 12/30 | 11:00 AM 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/bkn.png" group-title="NBA",Brooklyn Nets vs Portland Trail Blazers • Live since 10:52 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/brooklyn-nets-vs-portland-trail-blazers
 #EXTVLCOPT:http-reconnect=true
-https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/chi.png" group-title="NBA",Chicago Bulls vs Atlanta Hawks • Live since 8:05 AM 1
-#EXTVLCOPT:http-user-agent=okhttp/4.12.0
-#EXTVLCOPT:http-referrer=https://full90.org/live/basketball/chicago-bulls-vs-atlanta-hawks
-#EXTVLCOPT:http-reconnect=true
-https://full90.org/selfhost/cdn/s-d5874bf2cbd604b6963b.m3u8?cdn=1
+https://full90.org/selfhost/cdn/s-a130ea1d079cae0e68d8.m3u8?cdn=1
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/hou.png" group-title="NBA",Houston Rockets vs Golden State Warriors • 12/31 | 11:00 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/houston-rockets-vs-golden-state-warriors
@@ -2864,11 +2859,6 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/houston-rockets-vs-los-angeles-lakers
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/lac.png" group-title="NBA",La Clippers vs Indiana Pacers • Live since 8:36 AM 1
-#EXTVLCOPT:http-user-agent=okhttp/4.12.0
-#EXTVLCOPT:http-referrer=https://full90.org/live/basketball/la-clippers-vs-indiana-pacers
-#EXTVLCOPT:http-reconnect=true
-https://full90.org/selfhost/cdn/s-738af473899376fc3804.m3u8?cdn=1
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/mia.png" group-title="NBA",Miami Heat vs Dallas Mavericks • Live since 8:36 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/miami-heat-vs-dallas-mavericks
@@ -2884,7 +2874,7 @@ https://full90.org/selfhost/cdn/s-bb726ffaba3e0425ec63.m3u8?cdn=1
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/milwaukee-bucks-vs-oklahoma-city-thunder
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/selfhost/cdn/s-32b4adc3a2d07c311ad7.m3u8?cdn=1
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/no.png" group-title="NBA",New Orleans Pelicans vs Detroit Pistons • 12/31 | 8:00 AM 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/no.png" group-title="NBA",New Orleans Pelicans vs Detroit Pistons • Not Live Yet 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/new-orleans-pelicans-vs-detroit-pistons
 #EXTVLCOPT:http-reconnect=true
@@ -2894,21 +2884,16 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/new-york-knicks-vs-utah-jazz
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/orl.png" group-title="NBA",Orlando Magic vs Charlotte Hornets • Live since 8:05 AM 1
-#EXTVLCOPT:http-user-agent=okhttp/4.12.0
-#EXTVLCOPT:http-referrer=https://full90.org/live/basketball/orlando-magic-vs-charlotte-hornets
-#EXTVLCOPT:http-reconnect=true
-https://full90.org/selfhost/cdn/s-f01f53a4723ea14baacb.m3u8?cdn=1
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/phi.png" group-title="NBA",Philadelphia 76ers vs Phoenix Suns • 12/31 | 10:00 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/philadelphia-76ers-vs-phoenix-suns
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/phi.png" group-title="NBA",Philadelphia 76ers vs Sacramento Kings • 12/30 | 11:00 AM 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/phi.png" group-title="NBA",Philadelphia 76ers vs Sacramento Kings • Live since 10:52 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/philadelphia-76ers-vs-sacramento-kings
 #EXTVLCOPT:http-reconnect=true
-https://full90.org/placeholder-not-live.m3u8
+https://full90.org/selfhost/cdn/s-073ba03e477e3b536a5f.m3u8?cdn=1
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/sa.png" group-title="NBA",San Antonio Spurs vs Memphis Grizzlies • Live since 8:36 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/san-antonio-spurs-vs-memphis-grizzlies
@@ -2949,11 +2934,6 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/cincinnati-bengals-vs-baltimore-ravens
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="" group-title="NFL",Clemson Tigers vs Oklahoma State Cowboys • Live since 7:19 AM 1
-#EXTVLCOPT:http-user-agent=okhttp/4.12.0
-#EXTVLCOPT:http-referrer=https://full90.org/live/american-football/clemson-tigers-vs-oklahoma-state-cowboys
-#EXTVLCOPT:http-reconnect=true
-https://full90.org/selfhost/cdn/s-f8ed8a9dd27906521835.m3u8?cdn=1
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/cle.png" group-title="NFL",Cleveland Browns vs Indianapolis Colts • 01/04 | 2:00 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/cleveland-browns-vs-indianapolis-colts
