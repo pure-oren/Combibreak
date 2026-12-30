@@ -2819,6 +2819,11 @@ https://sps2.starzplayarabia.com/out/v1/15e7d1ffb99746dda03f71dbbbc3c08b/index.m
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=117c29396ec6fd295880013241a466e1:3dfb883251884e66d784111877c44b13
 https://sps3.starzplayarabia.com/out/v1/95528122fa434bcd948c9ed2e7afabee/index.mpd
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="" group-title="Fighting",Super Rizin 6 Nagoya S Year End Underdog Festival • Not Live Yet 1
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+#EXTVLCOPT:http-referrer=https://full90.org/live/fighting/super-rizin-6-nagoya-s-year-end-underdog-festival
+#EXTVLCOPT:http-reconnect=true
+https://full90.org/placeholder-not-live.m3u8
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="" group-title="Fighting",Tna Impact • Not Live Yet 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/fighting/tna-impact
@@ -2904,7 +2909,7 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/san-antonio-spurs-vs-charlotte-hornets
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/wsh.png" group-title="NBA",Washington Wizards vs Toronto Raptors • Not Live Yet 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/wsh.png" group-title="NBA",Washington Wizards vs Toronto Raptors • 12/31 | 8:30 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/washington-wizards-vs-toronto-raptors
 #EXTVLCOPT:http-reconnect=true
@@ -3024,7 +3029,7 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/san-francisco-49ers-vs-philadelphia-eagles
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/tb.png" group-title="NFL",Tampa Bay Buccaneers vs Los Angeles Rams • Not Live Yet 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/tb.png" group-title="NFL",Tampa Bay Buccaneers vs Los Angeles Rams • 01/04 | 2:00 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/tampa-bay-buccaneers-vs-los-angeles-rams
 #EXTVLCOPT:http-reconnect=true
@@ -3074,16 +3079,6 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTVLCOPT:http-referrer=https://full90.org/live/football/as-roma-vs-frosinone
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="" group-title="Soccer",Aston Villa vs Liverpool • Live since 6:21 AM 1
-#EXTVLCOPT:http-user-agent=okhttp/4.12.0
-#EXTVLCOPT:http-referrer=https://full90.org/live/football/aston-villa-vs-liverpool
-#EXTVLCOPT:http-reconnect=true
-https://full90.org/selfhost/cdn/s-d3d2242ec92dd50e7a16.m3u8?cdn=1
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="" group-title="Soccer",Aston Villa vs Liverpool • Live since 6:21 AM 2
-#EXTVLCOPT:http-user-agent=okhttp/4.12.0
-#EXTVLCOPT:http-referrer=https://full90.org/live/football/aston-villa-vs-liverpool
-#EXTVLCOPT:http-reconnect=true
-https://full90.org/selfhost/cdn/s-602f0c197b1ec21e384a.m3u8?cdn=1
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="" group-title="Soccer",Bologna vs Juventus • Not Live Yet 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/football/bologna-vs-juventus
