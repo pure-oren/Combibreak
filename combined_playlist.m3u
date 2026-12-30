@@ -2854,11 +2854,16 @@ https://full90.org/selfhost/cdn/s-a130ea1d079cae0e68d8.m3u8?cdn=1
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/houston-rockets-vs-golden-state-warriors
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/hou.png" group-title="NBA",Houston Rockets vs Los Angeles Lakers • 12/30 | 11:30 AM 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/hou.png" group-title="NBA",Houston Rockets vs Los Angeles Lakers • Live since 11:21 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/houston-rockets-vs-los-angeles-lakers
 #EXTVLCOPT:http-reconnect=true
-https://full90.org/placeholder-not-live.m3u8
+https://full90.org/selfhost/cdn/s-96939409c36bd0bb58d2.m3u8?cdn=1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/hou.png" group-title="NBA",Houston Rockets vs Los Angeles Lakers • Live since 11:21 AM 2
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+#EXTVLCOPT:http-referrer=https://full90.org/live/basketball/houston-rockets-vs-los-angeles-lakers
+#EXTVLCOPT:http-reconnect=true
+https://full90.org/selfhost/cdn/s-f999d44998496800ea06.m3u8?cdn=1
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/mia.png" group-title="NBA",Miami Heat vs Dallas Mavericks • Live since 8:36 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/miami-heat-vs-dallas-mavericks
@@ -2874,7 +2879,7 @@ https://full90.org/selfhost/cdn/s-bb726ffaba3e0425ec63.m3u8?cdn=1
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/milwaukee-bucks-vs-oklahoma-city-thunder
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/selfhost/cdn/s-32b4adc3a2d07c311ad7.m3u8?cdn=1
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/no.png" group-title="NBA",New Orleans Pelicans vs Detroit Pistons • Not Live Yet 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/no.png" group-title="NBA",New Orleans Pelicans vs Detroit Pistons • 12/31 | 8:00 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/new-orleans-pelicans-vs-detroit-pistons
 #EXTVLCOPT:http-reconnect=true
@@ -2924,7 +2929,7 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/carolina-panthers-vs-seattle-seahawks
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/chi.png" group-title="NFL",Chicago Bears vs Detroit Lions • 01/04 | 5:25 AM 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/chi.png" group-title="NFL",Chicago Bears vs Detroit Lions • Not Live Yet 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/chicago-bears-vs-detroit-lions
 #EXTVLCOPT:http-reconnect=true
