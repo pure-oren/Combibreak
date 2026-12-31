@@ -2879,11 +2879,6 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/milwaukee-bucks-vs-atlanta-hawks
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/no.png" group-title="NBA",New Orleans Pelicans vs Detroit Pistons • Live since 8:21 AM 1
-#EXTVLCOPT:http-user-agent=okhttp/4.12.0
-#EXTVLCOPT:http-referrer=https://full90.org/live/basketball/new-orleans-pelicans-vs-detroit-pistons
-#EXTVLCOPT:http-reconnect=true
-https://full90.org/selfhost/cdn/s-06770aee35ca0d23f37f.m3u8?cdn=1
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/ny.png" group-title="NBA",New York Knicks vs Phoenix Suns • 01/01 | 10:00 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/new-york-knicks-vs-phoenix-suns
@@ -2899,19 +2894,14 @@ https://full90.org/selfhost/cdn/s-e322cfc8d3b5a02ceec8.m3u8?cdn=1
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/orlando-magic-vs-indiana-pacers
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/phi.png" group-title="NBA",Philadelphia 76ers vs Phoenix Suns • Live since 10:23 AM 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/phi.png" group-title="NBA",Philadelphia 76ers vs Phoenix Suns • Not Live Yet 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/philadelphia-76ers-vs-phoenix-suns
 #EXTVLCOPT:http-reconnect=true
-https://full90.org/selfhost/cdn/s-866422fbcd188d4da766.m3u8?cdn=1
+https://full90.org/placeholder-not-live.m3u8
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/sa.png" group-title="NBA",San Antonio Spurs vs Charlotte Hornets • 01/01 | 2:00 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/san-antonio-spurs-vs-charlotte-hornets
-#EXTVLCOPT:http-reconnect=true
-https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/wsh.png" group-title="NBA",Washington Wizards vs Toronto Raptors • Not Live Yet 1
-#EXTVLCOPT:http-user-agent=okhttp/4.12.0
-#EXTVLCOPT:http-referrer=https://full90.org/live/basketball/washington-wizards-vs-toronto-raptors
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/ari.png" group-title="NFL",Arizona Cardinals vs Las Vegas Raiders • 01/04 | 5:05 AM 1
@@ -2929,7 +2919,7 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/carolina-panthers-vs-seattle-seahawks
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/chi.png" group-title="NFL",Chicago Bears vs Detroit Lions • Not Live Yet 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/chi.png" group-title="NFL",Chicago Bears vs Detroit Lions • 01/04 | 5:25 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/chicago-bears-vs-detroit-lions
 #EXTVLCOPT:http-reconnect=true
@@ -3043,7 +3033,7 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/utah-utes-vs-miami-hurricanes
 #EXTVLCOPT:http-reconnect=true
-https://full90.org/selfhost/cdn/s-7a3a253a6fd91d787220.m3u8?cdn=1
+https://full90.org/selfhost/cdn/s-91f213991f18c6a1fc25.m3u8?cdn=1
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="" group-title="NFL",Wake Forest Demon Deacons vs Texas Longhorns • Not Live Yet 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/wake-forest-demon-deacons-vs-texas-longhorns
