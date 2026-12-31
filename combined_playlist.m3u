@@ -2819,11 +2819,6 @@ https://sps2.starzplayarabia.com/out/v1/15e7d1ffb99746dda03f71dbbbc3c08b/index.m
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=117c29396ec6fd295880013241a466e1:3dfb883251884e66d784111877c44b13
 https://sps3.starzplayarabia.com/out/v1/95528122fa434bcd948c9ed2e7afabee/index.mpd
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="" group-title="Fighting",Super Rizin 6 Nagoya S Year End Underdog Festival • Not Live Yet 1
-#EXTVLCOPT:http-user-agent=okhttp/4.12.0
-#EXTVLCOPT:http-referrer=https://full90.org/live/fighting/super-rizin-6-nagoya-s-year-end-underdog-festival
-#EXTVLCOPT:http-reconnect=true
-https://full90.org/placeholder-not-live.m3u8
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="" group-title="Fighting",Tna Impact • Not Live Yet 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/fighting/tna-impact
@@ -2839,29 +2834,34 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTVLCOPT:http-referrer=https://full90.org/live/miscellaneous/kill-tony-live-new-year-s-eve-2026
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/bos.png" group-title="NBA",Boston Celtics vs Chicago Bulls • Live since 9:22 AM 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/bos.png" group-title="NBA",Boston Celtics vs Utah Jazz • 01/02 | 10:30 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
-#EXTVLCOPT:http-referrer=https://full90.org/live/basketball/boston-celtics-vs-chicago-bulls
+#EXTVLCOPT:http-referrer=https://full90.org/live/basketball/boston-celtics-vs-utah-jazz
 #EXTVLCOPT:http-reconnect=true
-https://full90.org/selfhost/cdn/s-9eebf6a1c4c696f407ef.m3u8?cdn=1
+https://full90.org/placeholder-not-live.m3u8
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/bkn.png" group-title="NBA",Brooklyn Nets vs Sacramento Kings • 01/01 | 7:00 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/brooklyn-nets-vs-sacramento-kings
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/den.png" group-title="NBA",Denver Nuggets vs Minnesota Timberwolves • 01/01 | 5:00 AM 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/dal.png" group-title="NBA",Dallas Mavericks vs Houston Rockets • 01/02 | 9:30 AM 1
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+#EXTVLCOPT:http-referrer=https://full90.org/live/basketball/dallas-mavericks-vs-houston-rockets
+#EXTVLCOPT:http-reconnect=true
+https://full90.org/placeholder-not-live.m3u8
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/den.png" group-title="NBA",Denver Nuggets vs Minnesota Timberwolves • Live since 6:21 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/denver-nuggets-vs-minnesota-timberwolves
 #EXTVLCOPT:http-reconnect=true
-https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/hou.png" group-title="NBA",Houston Rockets vs Golden State Warriors • 12/31 | 11:00 AM 1
-#EXTVLCOPT:http-user-agent=okhttp/4.12.0
-#EXTVLCOPT:http-referrer=https://full90.org/live/basketball/houston-rockets-vs-golden-state-warriors
-#EXTVLCOPT:http-reconnect=true
-https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/lac.png" group-title="NBA",La Clippers vs Cleveland Cavaliers • 01/01 | 4:00 AM 1
+https://full90.org/selfhost/cdn/s-bbecaf3061d1e84d963b.m3u8?cdn=1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/lac.png" group-title="NBA",La Clippers vs Cleveland Cavaliers • Live since 6:21 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/la-clippers-vs-cleveland-cavaliers
+#EXTVLCOPT:http-reconnect=true
+https://full90.org/selfhost/cdn/s-0a446954b6dba431d3a3.m3u8?cdn=1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/lac.png" group-title="NBA",La Clippers vs Toronto Raptors • 01/02 | 8:30 AM 1
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+#EXTVLCOPT:http-referrer=https://full90.org/live/basketball/la-clippers-vs-toronto-raptors
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/lal.png" group-title="NBA",Los Angeles Lakers vs New Orleans Pelicans • 01/01 | 9:00 AM 1
@@ -2874,34 +2874,39 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/miami-heat-vs-oklahoma-city-thunder
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/mil.png" group-title="NBA",Milwaukee Bucks vs Atlanta Hawks • 01/01 | 4:00 AM 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/mil.png" group-title="NBA",Milwaukee Bucks vs Atlanta Hawks • Live since 6:21 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/milwaukee-bucks-vs-atlanta-hawks
 #EXTVLCOPT:http-reconnect=true
-https://full90.org/placeholder-not-live.m3u8
+https://full90.org/selfhost/cdn/s-0ee42ae24d152add9572.m3u8?cdn=1
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/ny.png" group-title="NBA",New York Knicks vs Phoenix Suns • 01/01 | 10:00 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/new-york-knicks-vs-phoenix-suns
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/ny.png" group-title="NBA",New York Knicks vs Utah Jazz • Live since 10:23 AM 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/orl.png" group-title="NBA",Orlando Magic vs Detroit Pistons • 01/02 | 8:30 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
-#EXTVLCOPT:http-referrer=https://full90.org/live/basketball/new-york-knicks-vs-utah-jazz
+#EXTVLCOPT:http-referrer=https://full90.org/live/basketball/orlando-magic-vs-detroit-pistons
 #EXTVLCOPT:http-reconnect=true
-https://full90.org/selfhost/cdn/s-e322cfc8d3b5a02ceec8.m3u8?cdn=1
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/orl.png" group-title="NBA",Orlando Magic vs Indiana Pacers • 01/01 | 4:00 AM 1
+https://full90.org/placeholder-not-live.m3u8
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/orl.png" group-title="NBA",Orlando Magic vs Indiana Pacers • Live since 6:21 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/orlando-magic-vs-indiana-pacers
 #EXTVLCOPT:http-reconnect=true
-https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/phi.png" group-title="NBA",Philadelphia 76ers vs Phoenix Suns • Not Live Yet 1
+https://full90.org/selfhost/cdn/s-96e20127841484871dc0.m3u8?cdn=1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/orl.png" group-title="NBA",Orlando Magic vs Indiana Pacers • Live since 6:21 AM 2
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
-#EXTVLCOPT:http-referrer=https://full90.org/live/basketball/philadelphia-76ers-vs-phoenix-suns
+#EXTVLCOPT:http-referrer=https://full90.org/live/basketball/orlando-magic-vs-indiana-pacers
+#EXTVLCOPT:http-reconnect=true
+https://full90.org/selfhost/cdn/s-a8ab269f2b98e65a35aa.m3u8?cdn=1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/phi.png" group-title="NBA",Philadelphia 76ers vs Milwaukee Bucks • 01/02 | 9:00 AM 1
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+#EXTVLCOPT:http-referrer=https://full90.org/live/basketball/philadelphia-76ers-vs-milwaukee-bucks
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/sa.png" group-title="NBA",San Antonio Spurs vs Charlotte Hornets • 01/01 | 2:00 AM 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/sa.png" group-title="NBA",San Antonio Spurs vs Washington Wizards • 01/02 | 6:00 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
-#EXTVLCOPT:http-referrer=https://full90.org/live/basketball/san-antonio-spurs-vs-charlotte-hornets
+#EXTVLCOPT:http-referrer=https://full90.org/live/basketball/san-antonio-spurs-vs-washington-wizards
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/ari.png" group-title="NFL",Arizona Cardinals vs Las Vegas Raiders • 01/04 | 5:05 AM 1
@@ -2969,7 +2974,7 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/lsu-tigers-vs-iowa-state-cyclones
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/mia.png" group-title="NFL",Miami Dolphins vs Buffalo Bills • 01/04 | 2:00 AM 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/mia.png" group-title="NFL",Miami Dolphins vs Buffalo Bills • Not Live Yet 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/miami-dolphins-vs-buffalo-bills
 #EXTVLCOPT:http-reconnect=true
@@ -2977,11 +2982,6 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="" group-title="NFL",Missouri Tigers vs Baylor Bears • Not Live Yet 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/missouri-tigers-vs-baylor-bears
-#EXTVLCOPT:http-reconnect=true
-https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="" group-title="NFL",Nebraska Cornhuskers vs Florida Gators • Not Live Yet 1
-#EXTVLCOPT:http-user-agent=okhttp/4.12.0
-#EXTVLCOPT:http-referrer=https://full90.org/live/american-football/nebraska-cornhuskers-vs-florida-gators
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/ne.png" group-title="NFL",New England Patriots vs Denver Broncos • 01/04 | 9:20 AM 1
@@ -3004,11 +3004,11 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/notre-dame-fighting-irish-vs-iowa-hawkeyes
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="" group-title="NFL",Ole Miss Rebels vs Usc Trojans • Not Live Yet 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="" group-title="NFL",Ole Miss Rebels vs Usc Trojans • Live since 6:21 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/ole-miss-rebels-vs-usc-trojans
 #EXTVLCOPT:http-reconnect=true
-https://full90.org/placeholder-not-live.m3u8
+https://full90.org/selfhost/cdn/s-26f47c7fc67b5ef3bfa8.m3u8?cdn=1
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/sf.png" group-title="NFL",San Francisco 49ers vs Philadelphia Eagles • 01/04 | 5:25 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/san-francisco-49ers-vs-philadelphia-eagles
@@ -3024,16 +3024,11 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/tennessee-titans-vs-pittsburgh-steelers
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="" group-title="NFL",Ucla Bruins vs Smu Mustangs • Not Live Yet 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="" group-title="NFL",Ucla Bruins vs Smu Mustangs • Live since 6:21 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/ucla-bruins-vs-smu-mustangs
 #EXTVLCOPT:http-reconnect=true
-https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="" group-title="NFL",Utah Utes vs Miami Hurricanes • Live since 8:21 AM 1
-#EXTVLCOPT:http-user-agent=okhttp/4.12.0
-#EXTVLCOPT:http-referrer=https://full90.org/live/american-football/utah-utes-vs-miami-hurricanes
-#EXTVLCOPT:http-reconnect=true
-https://full90.org/selfhost/cdn/s-91f213991f18c6a1fc25.m3u8?cdn=1
+https://full90.org/selfhost/cdn/s-2e0dae372cf15f91920b.m3u8?cdn=1
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="" group-title="NFL",Wake Forest Demon Deacons vs Texas Longhorns • Not Live Yet 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/wake-forest-demon-deacons-vs-texas-longhorns
