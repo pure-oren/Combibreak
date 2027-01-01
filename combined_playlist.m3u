@@ -2849,11 +2849,6 @@ https://full90.org/selfhost/cdn/s-ad8e48c6cfa380899173.m3u8?cdn=1
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/dallas-mavericks-vs-houston-rockets
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/den.png" group-title="NBA",Denver Nuggets vs Minnesota Timberwolves • Live since 6:21 AM 1
-#EXTVLCOPT:http-user-agent=okhttp/4.12.0
-#EXTVLCOPT:http-referrer=https://full90.org/live/basketball/denver-nuggets-vs-minnesota-timberwolves
-#EXTVLCOPT:http-reconnect=true
-https://full90.org/selfhost/cdn/s-bbecaf3061d1e84d963b.m3u8?cdn=1
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/lac.png" group-title="NBA",La Clippers vs Toronto Raptors • 01/02 | 8:30 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/la-clippers-vs-toronto-raptors
@@ -2909,7 +2904,7 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/chicago-bears-vs-detroit-lions
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/cin.png" group-title="NFL",Cincinnati Bengals vs Baltimore Ravens • 01/01 | 9:15 AM 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/cin.png" group-title="NFL",Cincinnati Bengals vs Baltimore Ravens • Not Live Yet 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/cincinnati-bengals-vs-baltimore-ravens
 #EXTVLCOPT:http-reconnect=true
@@ -2934,7 +2929,7 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/green-bay-packers-vs-houston-texans
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/jax.png" group-title="NFL",Jacksonville Jaguars vs Washington Commanders • 01/03 | 5:30 AM 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/jax.png" group-title="NFL",Jacksonville Jaguars vs Washington Commanders • Not Live Yet 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/jacksonville-jaguars-vs-washington-commanders
 #EXTVLCOPT:http-reconnect=true
@@ -2954,16 +2949,16 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/lsu-tigers-vs-iowa-state-cyclones
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/mia.png" group-title="NFL",Miami Dolphins vs Buffalo Bills • Not Live Yet 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/mia.png" group-title="NFL",Miami Dolphins vs Buffalo Bills • 01/04 | 2:00 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/miami-dolphins-vs-buffalo-bills
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="" group-title="NFL",Missouri Tigers vs Baylor Bears • Not Live Yet 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="" group-title="NFL",Missouri Tigers vs Baylor Bears • Live since 8:20 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/missouri-tigers-vs-baylor-bears
 #EXTVLCOPT:http-reconnect=true
-https://full90.org/placeholder-not-live.m3u8
+https://full90.org/selfhost/cdn/s-6d1d06edd468af9aebda.m3u8?cdn=1
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/ne.png" group-title="NFL",New England Patriots vs Denver Broncos • 01/04 | 9:20 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/new-england-patriots-vs-denver-broncos
