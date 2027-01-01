@@ -2903,11 +2903,6 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/cincinnati-bengals-vs-baltimore-ravens
 #EXTVLCOPT:http-reconnect=true
-https://full90.org/selfhost/cdn/s-3989f93a5b3c15f3dc29.m3u8?cdn=1
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/cin.png" group-title="NFL",Cincinnati Bengals vs Baltimore Ravens • Live since 9:21 AM 2
-#EXTVLCOPT:http-user-agent=okhttp/4.12.0
-#EXTVLCOPT:http-referrer=https://full90.org/live/american-football/cincinnati-bengals-vs-baltimore-ravens
-#EXTVLCOPT:http-reconnect=true
 https://full90.org/selfhost/cdn/s-b12df0ed63f758e7d61d.m3u8?cdn=1
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/cle.png" group-title="NFL",Cleveland Browns vs Indianapolis Colts • 01/04 | 2:00 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
@@ -2954,11 +2949,11 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/miami-dolphins-vs-buffalo-bills
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="" group-title="NFL",Missouri Tigers vs Baylor Bears • Live since 8:20 AM 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="" group-title="NFL",Missouri Tigers vs Baylor Bears • Not Live Yet 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/missouri-tigers-vs-baylor-bears
 #EXTVLCOPT:http-reconnect=true
-https://full90.org/selfhost/cdn/s-6d1d06edd468af9aebda.m3u8?cdn=1
+https://full90.org/placeholder-not-live.m3u8
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/ne.png" group-title="NFL",New England Patriots vs Denver Broncos • 01/04 | 9:20 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/new-england-patriots-vs-denver-broncos
@@ -2989,7 +2984,7 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/tampa-bay-buccaneers-vs-los-angeles-rams
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/ten.png" group-title="NFL",Tennessee Titans vs Pittsburgh Steelers • 01/04 | 2:00 AM 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nfl/500/ten.png" group-title="NFL",Tennessee Titans vs Pittsburgh Steelers • Not Live Yet 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/american-football/tennessee-titans-vs-pittsburgh-steelers
 #EXTVLCOPT:http-reconnect=true
