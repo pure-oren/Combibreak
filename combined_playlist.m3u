@@ -2834,16 +2834,11 @@ https://full90.org/placeholder-not-live.m3u8
 #EXTVLCOPT:http-referrer=https://full90.org/live/miscellaneous/kill-tony-live-new-year-s-eve-2026
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/bos.png" group-title="NBA",Boston Celtics vs Utah Jazz • Not Live Yet 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/bos.png" group-title="NBA",Boston Celtics vs Utah Jazz • 01/02 | 10:30 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/boston-celtics-vs-utah-jazz
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/placeholder-not-live.m3u8
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/bkn.png" group-title="NBA",Brooklyn Nets vs Sacramento Kings • Live since 7:20 AM 1
-#EXTVLCOPT:http-user-agent=okhttp/4.12.0
-#EXTVLCOPT:http-referrer=https://full90.org/live/basketball/brooklyn-nets-vs-sacramento-kings
-#EXTVLCOPT:http-reconnect=true
-https://full90.org/selfhost/cdn/s-ad8e48c6cfa380899173.m3u8?cdn=1
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/dal.png" group-title="NBA",Dallas Mavericks vs Houston Rockets • 01/02 | 9:30 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/dallas-mavericks-vs-houston-rockets
@@ -2864,11 +2859,11 @@ https://full90.org/selfhost/cdn/s-3f893254cbfef4c5d43b.m3u8?cdn=1
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/miami-heat-vs-oklahoma-city-thunder
 #EXTVLCOPT:http-reconnect=true
 https://full90.org/selfhost/cdn/s-d2a25e8f14e4c823b2fc.m3u8?cdn=1
-#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/ny.png" group-title="NBA",New York Knicks vs Phoenix Suns • 01/01 | 10:00 AM 1
+#EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/ny.png" group-title="NBA",New York Knicks vs Phoenix Suns • Live since 10:21 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/new-york-knicks-vs-phoenix-suns
 #EXTVLCOPT:http-reconnect=true
-https://full90.org/placeholder-not-live.m3u8
+https://full90.org/selfhost/cdn/s-3bc2e4b8950422947686.m3u8?cdn=1
 #EXTINF:-1 tvg-id="Live.Event.us" tvg-logo="https://a.espncdn.com/i/teamlogos/nba/500/orl.png" group-title="NBA",Orlando Magic vs Detroit Pistons • 01/02 | 8:30 AM 1
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 #EXTVLCOPT:http-referrer=https://full90.org/live/basketball/orlando-magic-vs-detroit-pistons
